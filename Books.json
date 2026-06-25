@@ -1,0 +1,146 @@
+[
+    {
+        "book_id": "S001",
+        "title": "Giao trinh Ky thuat lap trinh",
+        "author": "Nguyen Dinh Thang",
+        "genre": "Giao trinh",
+        "total_qty": 10,
+        "available_qty": 9,
+        "status": "available"
+    },
+    {
+        "book_id": "S002",
+        "title": "Lap trinh Python co ban",
+        "author": "Tran Van Binh",
+        "genre": "Lap trinh",
+        "total_qty": 5,
+        "available_qty": 5,
+        "status": "available"
+    },
+    {
+        "book_id": "S003",
+        "title": "Co so du lieu va He thong thong tin",
+        "author": "Le Thi Cuc",
+        "genre": "Chuyen nganh",
+        "total_qty": 3,
+        "available_qty": 3,
+        "status": "available"
+    },
+    {
+        "book_id": "S004",
+        "title": "Quan tri he dieu hanh Linux",
+        "author": "Pham Van Duong",
+        "genre": "Tin hoc",
+        "total_qty": 4,
+        "available_qty": 4,
+        "status": "available"
+    },
+    {
+        "book_id": "S005",
+        "title": "Giáo trình Kỹ thuật lập trình",
+        "author": "Đại học Bách Khoa Hà Nội",
+        "genre": "Giáo trình",
+        "total_qty": 20,
+        "available_qty": 20,
+        "status": "available"
+    },
+    {
+        "book_id": "S006",
+        "title": "Cấu trúc dữ liệu và giải thuật",
+        "author": "Viện Toán ứng dụng và Tin học",
+        "genre": "Giáo trình",
+        "total_qty": 15,
+        "available_qty": 14,
+        "status": "available"
+    },
+    {
+        "book_id": "S007",
+        "title": "Toán rời rạc",
+        "author": "Nguyễn Đức Nghĩa",
+        "genre": "Giáo trình",
+        "total_qty": 25,
+        "available_qty": 18,
+        "status": "available"
+    },
+    {
+        "book_id": "S008",
+        "title": "Lập trình Python toàn tập",
+        "author": "Mark Lutz",
+        "genre": "Công nghệ thông tin",
+        "total_qty": 10,
+        "available_qty": 10,
+        "status": "available"
+    },
+    {
+        "book_id": "S009",
+        "title": "Quản trị hệ thống Oracle Linux",
+        "author": "Richard Petersen",
+        "genre": "Hệ điều hành",
+        "total_qty": 5,
+        "available_qty": 5,
+        "status": "available"
+    },
+    {
+        "book_id": "S010",
+        "title": "Hệ thống thông tin quản lý (MIS)",
+        "author": "Kenneth C. Laudon",
+        "genre": "Kinh tế - Quản lý",
+        "total_qty": 12,
+        "available_qty": 12,
+        "status": "available"
+    },
+    {
+        "book_id": "S011",
+        "title": "Phân tích và Thiết kế hệ thống",
+        "author": "Eric Ries",
+        "genre": "Kinh doanh",
+        "total_qty": 8,
+        "available_qty": 7,
+        "status": "available"
+    },
+    {
+        "book_id": "S012",
+        "title": "Kỹ thuật Ô tô và Động cơ đốt trong",
+        "author": "Nguyễn Khắc Trai",
+        "genre": "Kỹ thuật cơ khí",
+        "total_qty": 4,
+        "available_qty": 4,
+        "status": "available"
+    },
+    {
+        "book_id": "S013",
+        "title": "Kỹ thuật di chuyển trong Cầu lông",
+        "author": "Lining Sports",
+        "genre": "Thể thao",
+        "total_qty": 6,
+        "available_qty": 6,
+        "status": "available"
+    },
+    {
+        "book_id": "S014",
+        "title": "Khí động học trong xe đua F1",
+        "author": "Adrian Newey",
+        "genre": "Kỹ thuật",
+        "total_qty": 3,
+        "available_qty": 3,
+        "status": "available"
+    },
+    {
+        "book_id": "S015",
+        "title": "Phân tích và Thiết kế hệ thống",
+        "author": "HUST",
+        "genre": "Giáo trình",
+        "total_qty": 10,
+        "available_qty": 9,
+        "status": "available"
+    },
+    {
+        "book_id": "S016",
+        "title": "Nghệ thuật Đổi mới sáng tạo",
+        "author": "Tom Kelley",
+        "genre": "Kỹ năng mềm",
+        "total_qty": 7,
+        "available_qty": 7,
+        "status": "available"
+    }
+]

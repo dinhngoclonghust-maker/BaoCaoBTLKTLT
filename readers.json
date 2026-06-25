@@ -1,0 +1,62 @@
+[
+    {
+        "reader_id": "20240001",
+        "name": "Nguyen Tien Dat",
+        "reader_type": "sinh_vien",
+        "max_borrow": 3
+    },
+    {
+        "reader_id": "20240002",
+        "name": "Tran Minh Hoang",
+        "reader_type": "sinh_vien",
+        "max_borrow": 3
+    },
+    {
+        "reader_id": "GV001",
+        "name": "TS. Nguyen Thi Thu Huyen",
+        "reader_type": "giang_vien",
+        "max_borrow": 5
+    },
+    {
+        "reader_id": "GV002",
+        "name": "TS. Nguyen Duc Trong",
+        "reader_type": "giang_vien",
+        "max_borrow": 5
+    },
+    {
+        "reader_id": "202419079",
+        "name": "DinhNgocLong",
+        "reader_type": "sinh_vien",
+        "max_borrow": 3
+    },
+    {
+        "reader_id": "20240005",
+        "name": "Nguyen Cong Hoang",
+        "reader_type": "sinh_vien",
+        "max_borrow": 3
+    },
+    {
+        "reader_id": "20240008",
+        "name": "Vu The Hung",
+        "reader_type": "sinh_vien",
+        "max_borrow": 3
+    },
+    {
+        "reader_id": "20240006",
+        "name": "Giang Minh Tuan",
+        "reader_type": "sinh_vien",
+        "max_borrow": 3
+    },
+    {
+        "reader_id": "GV003",
+        "name": "PGS Nguyễn Thiệu Huy",
+        "reader_type": "giang_vien",
+        "max_borrow": 5
+    },
+    {
+        "reader_id": "20240009",
+        "name": "Vũ Lương Nguyên",
+        "reader_type": "sinh_vien",
+        "max_borrow": 3
+    }
+]

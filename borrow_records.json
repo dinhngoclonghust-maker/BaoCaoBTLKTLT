@@ -1,0 +1,142 @@
+[
+    {
+        "record_id": "PM001",
+        "reader_id": "20230001",
+        "book_id": "S001",
+        "borrow_date": "2026-06-18",
+        "due_date": "2026-07-02",
+        "return_date": null,
+        "status": "borrowing",
+        "fine": 0
+    },
+    {
+        "record_id": "PM002",
+        "reader_id": "202419079",
+        "book_id": "S004",
+        "borrow_date": "2026-06-18",
+        "due_date": "2026-07-02",
+        "return_date": "2026-06-18",
+        "status": "returned",
+        "fine": 0
+    },
+    {
+        "record_id": "PM003",
+        "reader_id": "202419079",
+        "book_id": "S015",
+        "borrow_date": "2026-06-18",
+        "due_date": "2026-07-02",
+        "return_date": null,
+        "status": "borrowing",
+        "fine": 0
+    },
+    {
+        "record_id": "PM004",
+        "reader_id": "202419079",
+        "book_id": "S007",
+        "borrow_date": "2026-06-18",
+        "due_date": "2026-07-02",
+        "return_date": null,
+        "status": "borrowing",
+        "fine": 0
+    },
+    {
+        "record_id": "PM005",
+        "reader_id": "202419079",
+        "book_id": "S007",
+        "borrow_date": "2026-06-18",
+        "due_date": "2026-07-02",
+        "return_date": null,
+        "status": "borrowing",
+        "fine": 0
+    },
+    {
+        "record_id": "PM006",
+        "reader_id": "20240006",
+        "book_id": "S006",
+        "borrow_date": "2026-06-18",
+        "due_date": "2026-07-02",
+        "return_date": null,
+        "status": "borrowing",
+        "fine": 0
+    },
+    {
+        "record_id": "PM007",
+        "reader_id": "GV002",
+        "book_id": "S011",
+        "borrow_date": "2026-06-18",
+        "due_date": "2026-07-18",
+        "return_date": null,
+        "status": "borrowing",
+        "fine": 0
+    },
+    {
+        "record_id": "PM008",
+        "reader_id": "20240006",
+        "book_id": "S007",
+        "borrow_date": "2026-06-19",
+        "due_date": "2026-07-03",
+        "return_date": null,
+        "status": "borrowing",
+        "fine": 0
+    },
+    {
+        "record_id": "PM009",
+        "reader_id": "20240008",
+        "book_id": "S007",
+        "borrow_date": "2026-06-19",
+        "due_date": "2026-07-03",
+        "return_date": null,
+        "status": "borrowing",
+        "fine": 0
+    },
+    {
+        "record_id": "PM010",
+        "reader_id": "GV002",
+        "book_id": "S007",
+        "borrow_date": "2026-06-20",
+        "due_date": "2026-07-20",
+        "return_date": null,
+        "status": "borrowing",
+        "fine": 0
+    },
+    {
+        "record_id": "PM011",
+        "reader_id": "GV003",
+        "book_id": "S007",
+        "borrow_date": "2026-06-21",
+        "due_date": "2026-07-21",
+        "return_date": null,
+        "status": "borrowing",
+        "fine": 0
+    },
+    {
+        "record_id": "PM012",
+        "reader_id": "SV",
+        "book_id": "S007",
+        "borrow_date": "2026-06-21",
+        "due_date": "2026-07-05",
+        "return_date": null,
+        "status": "borrowing",
+        "fine": 0
+    },
+    {
+        "record_id": "PM013",
+        "reader_id": "20240009",
+        "book_id": "S008",
+        "borrow_date": "2026-06-12",
+        "due_date": "2026-06-21",
+        "return_date": "2026-06-22",
+        "status": "returned",
+        "fine": 5000
+    },
+    {
+        "record_id": "PM014",
+        "reader_id": "20240008",
+        "book_id": "S009",
+        "borrow_date": "2026-04-34",
+        "due_date": "2026-06-06",
+        "return_date": "2026-06-22",
+        "status": "returned",
+        "fine": 80000
+    }
+]
